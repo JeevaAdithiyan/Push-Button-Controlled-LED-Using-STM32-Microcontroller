@@ -47,15 +47,7 @@ Circuit Connections
 
     HAL_Delay(20);
 }
-Flowchart
-flowchart TD
-    A([Start]) --> B[Initialize GPIO pins]
-    B --> C[Read push button status]
-    C --> D{Button pressed?}
-    D -- Yes --> E[Turn ON LED]
-    D -- No --> F[Turn OFF LED]
-    E --> C
-    F --> C
+
 
     Output
 
