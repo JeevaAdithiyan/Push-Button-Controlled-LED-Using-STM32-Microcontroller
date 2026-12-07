@@ -50,6 +50,7 @@ Circuit Connections
 
 
     Output
+<img width="756" height="696" alt="Screenshot 2026-12-07 180511" src="https://github.com/user-attachments/assets/00313317-7fda-4d22-880e-0cec4c405951" />
 
 
 
